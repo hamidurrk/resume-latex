@@ -107,8 +107,8 @@
 %-------------------------------------------------------------------------------
 %% Page Layout
 % Configure page margins with geometry
-\geometry{left=0.5cm, top= 0.75 cm, right=0.5cm, bottom=0.75cm, footskip=.5cm}
-
+% \geometry{left=0.5cm, top= 0.75 cm, right=0.5cm, bottom=0.75cm, footskip=.5cm}
+\geometry{left=1.25cm, top=1.25cm, right=1.25cm, bottom=1.25cm, footskip=0.5cm}
 %% Header & Footer
 % Set offset to each header and footer
 \fancyhfoffset{0em}
@@ -192,50 +192,51 @@
 %-------------------------------------------------------------------------------
 % Configure styles for each CV elements
 % For fundamental structures
-\newcommand*{\headerfirstnamestyle}[1]{{\fontsize{18pt}{1em}\headerfont\bfseries\color{text} #1}}
-\newcommand*{\headerlastnamestyle}[1]{{\fontsize{18pt}{1em}\headerfont\bfseries\color{text} #1}}
-\newcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{1em}\bodyfont\scshape\color{awesome} #1}}
-\newcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{1em}\headerfont\itshape\color{text} #1}}
-\newcommand*{\headersocialstyle}[1]{{\fontsize{10pt}{1em}\headerfont\color{text} #1}}
-\newcommand*{\headerquotestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\itshape\color{darktext} #1}}
-\newcommand*{\footerstyle}[1]{{\fontsize{9pt}{1em}\footerfont\scshape\color{text} #1}}
-\newcommand*{\sectionstyle}[1]{{\fontsize{10pt}{1em}\bodyfont\scshape\bfseries\color{darktext}\@sectioncolor #1}}
-\newcommand*{\subsectionstyle}[1]{{\fontsize{12pt}{1em}\bodyfont\scshape\textcolor{darktext}{#1}}}
-\newcommand*{\paragraphstyle}{\fontsize{9pt}{1em}\bodyfontlight\upshape\color{darktext}}
+\newcommand*{\headerfirstnamestyle}[1]{{\fontsize{16pt}{1.3em}\headerfont\bfseries\color{text} #1}}
+\newcommand*{\headerlastnamestyle}[1]{{\fontsize{16pt}{1.3em}\headerfont\bfseries\color{text} #1}}
+\newcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\scshape\color{awesome} #1}}
+\newcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{1.3em}\headerfont\itshape\color{text} #1}}
+\newcommand*{\headersocialstyle}[1]{{\fontsize{10pt}{1.3em}\headerfont\color{text} #1}}
+\newcommand*{\headerquotestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfont\itshape\color{darktext} #1}}
+\newcommand*{\footerstyle}[1]{{\fontsize{9pt}{1.3em}\footerfont\scshape\color{text} #1}}
+\newcommand*{\sectionstyle}[1]{{\fontsize{13pt}{1.3em}\bodyfont\scshape\bfseries\color{darktext}\@sectioncolor #1}}
+\newcommand*{\subsectionstyle}[1]{{\fontsize{12pt}{1.3em}\bodyfont\scshape\textcolor{darktext}{#1}}}
+\newcommand*{\paragraphstyle}{\fontsize{9pt}{1.3em}\bodyfontlight\upshape\color{darktext}}
 
 % For elements of entry
-\newcommand*{\entrytitlestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\entrypositionstyle}[1]{{\fontsize{10pt}{1em}\bodyfont\scshape\color{darktext} #1}}
-\newcommand*{\entrydatestyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\slshape\color{darktext} #1}}
-\newcommand*{\entrylocationstyle}[1]{{\fontsize{10pt}{1em}\bodyfontlight\slshape\bfseries\color{awesome} #1}}
-\newcommand*{\descriptionstyle}[1]{{\fontsize{10pt}{1em}\bodyfontlight\upshape\color{darktext} #1}}
+\newcommand*{\entrytitlestyle}[1]{{\fontsize{10.5pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\entrypositionstyle}[1]{{\fontsize{10.5pt}{1.3em}\bodyfont\scshape\color{darktext} #1}}
+\newcommand*{\entrydatestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
+\newcommand*{\entrylocationstyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\slshape\bfseries\color{awesome} #1}}
+\newcommand*{\descriptionstyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\upshape\color{darktext} #1}}
+\newcommand*{\descriptionstylealt}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\raggedright\upshape\color{darktext} #1}}
 
 % For elements of subentry
-\newcommand*{\subentrytitlestyle}[1]{{\fontsize{8pt}{1em}\bodyfont\mdseries\color{darktext} #1}}
-\newcommand*{\subentrypositionstyle}[1]{{\fontsize{7pt}{1em}\bodyfont\scshape\color{darktext} #1}}
-\newcommand*{\subentrydatestyle}[1]{{\fontsize{7pt}{1em}\bodyfontlight\slshape\color{darktext} #1}}
-\newcommand*{\subentrylocationstyle}[1]{{\fontsize{7pt}{1em}\bodyfontlight\slshape\color{darktext} #1}}
-\newcommand*{\subdescriptionstyle}[1]{{\fontsize{8pt}{1em}\bodyfontlight\upshape\color{darktext} #1}}
+\newcommand*{\subentrytitlestyle}[1]{{\fontsize{8pt}{1.3em}\bodyfont\mdseries\color{darktext} #1}}
+\newcommand*{\subentrypositionstyle}[1]{{\fontsize{7pt}{1.3em}\bodyfont\scshape\color{darktext} #1}}
+\newcommand*{\subentrydatestyle}[1]{{\fontsize{7pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
+\newcommand*{\subentrylocationstyle}[1]{{\fontsize{7pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
+\newcommand*{\subdescriptionstyle}[1]{{\fontsize{8pt}{1.3em}\bodyfontlight\upshape\color{darktext} #1}}
 
 % For elements of honor
-\newcommand*{\honortitlestyle}[1]{{\fontsize{9pt}{1em}\bodyfont\color{darktext} #1}}
-\newcommand*{\honorpositionstyle}[1]{{\fontsize{9pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\honordatestyle}[1]{{\fontsize{9pt}{1em}\bodyfont\color{darktext} #1}}
-\newcommand*{\honorlocationstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\slshape\color{awesome} #1}}
+\newcommand*{\honortitlestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\color{darktext} #1}}
+\newcommand*{\honorpositionstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\honordatestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\color{darktext} #1}}
+\newcommand*{\honorlocationstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfontlight\slshape\color{awesome} #1}}
 
 % For elements of skill
-\newcommand*{\skilltypestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\skillsetstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\color{darktext} #1}}
+\newcommand*{\skilltypestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\skillsetstyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\color{darktext} #1}}
 
 % For elements of the cover letter
-\newcommand*{\lettersectionstyle}[1]{{\fontsize{14pt}{1em}\bodyfont\bfseries\color{text}\@sectioncolor #1}}
-\newcommand*{\recipientaddressstyle}[1]{{\fontsize{9pt}{1em}\bodyfont\scshape\color{darktext} #1}}
-\newcommand*{\recipienttitlestyle}[1]{{\fontsize{11pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\lettertitlestyle}[1]{{\fontsize{10pt}{1em}\bodyfontlight\bfseries\color{darktext} \underline{#1}}}
-\newcommand*{\letterdatestyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\slshape\color{darktext} #1}}
+\newcommand*{\lettersectionstyle}[1]{{\fontsize{14pt}{1.3em}\bodyfont\bfseries\color{text}\@sectioncolor #1}}
+\newcommand*{\recipientaddressstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\scshape\color{darktext} #1}}
+\newcommand*{\recipienttitlestyle}[1]{{\fontsize{11pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\lettertitlestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\bfseries\color{darktext} \underline{#1}}}
+\newcommand*{\letterdatestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
 \newcommand*{\lettertextstyle}{\fontsize{10pt}{1.4em}\bodyfontlight\upshape\color{darktext}}
-\newcommand*{\letternamestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\letterenclosurestyle}[1]{{\fontsize{10pt}{1em}\bodyfontlight\slshape\color{darktext} #1}}
+\newcommand*{\letternamestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\letterenclosurestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
 
 
 %-------------------------------------------------------------------------------
@@ -594,26 +595,40 @@
   \end{tabular*}%
 }
 \newcommand*{\cventryprojects}[5]{%
-  \vspace{-2.0mm}
+  \vspace{-0.5mm}
   \setlength\tabcolsep{0pt}
   \setlength{\extrarowheight}{0pt}
   \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
-      \entrytitlestyle{#2} \hspace{1.0mm} \entrypositionstyle{#1} & \entrylocationstyle{#3} \\
+      % \entrytitlestyle{#2} \hspace{1.0mm} \entrypositionstyle{#1} & \entrylocationstyle{#3} \\
+      \entrytitlestyle{#2} \hspace{1.0mm} & \entrylocationstyle{#1} \\
       % \entrypositionstyle{#1} & \entrydatestyle{#4} \\
     \end{tabular*}%
-    \vspace{-2.5mm}
+    \vspace{-3.5mm}
     \descriptionstyle{#5}
 }
 \newcommand*{\cventryalt}[5]{%
-  \vspace{-2.0mm}
+  \vspace{-0.5mm}
   \setlength\tabcolsep{0pt}
   \setlength{\extrarowheight}{0pt}
   \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} L{0.33\textwidth} C{0.34\textwidth} R{0.33\textwidth}}
     \entrytitlestyle{#3} & \entrytitlestyle{#2} & \entrytitlestyle{#4} \\
     % \multicolumn{3}{c}{\descriptionstyle{#5}}
   \end{tabular*}%
-  \vspace{-2.0mm}
+  \vspace{-3.5mm}
   \descriptionstyle{#5}
+  \vspace{0.7mm}
+}
+\newcommand*{\cventryalttwo}[5]{%
+  \par\noindent
+  \vspace{-7.5mm}
+  \setlength\tabcolsep{0pt}
+  \setlength{\extrarowheight}{0pt}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} L{0.33\textwidth} C{0.34\textwidth} R{0.33\textwidth}}
+    \entrytitlestyle{#3} & \entrytitlestyle{#2} & \entrytitlestyle{#4} \\
+    % \multicolumn{3}{c}{\descriptionstyle{#5}}
+  \end{tabular*}%
+  \vspace{-5.5mm}
+  \par\noindent\parbox[t]{\textwidth}{\descriptionstylealt{#5}}%
   \vspace{0.7mm}
 }
 
