@@ -79,7 +79,9 @@
 % Needed to use icons from font-awesome
 % (https://github.com/posquit0/latex-fontawesome)
 \RequirePackage{fontawesome}
-\RequirePackage[default,opentype]{sourcesanspro}
+\setmainfont{Times New Roman}
+\setsansfont{Times New Roman}
+\newfontfamily\tnrfont{Times New Roman}
 % Needed for the photo ID
 \RequirePackage[skins]{tcolorbox}
 % Needed to deal a paragraphs
@@ -167,25 +169,12 @@
 % Set the FontAwesome font to be up-to-date.
 \newfontfamily\headerFA[Path=\@fontdir]{FontAwesome}
 % Set font for header (default is Roboto)
-\newfontfamily\headerfont[
-  Path=\@fontdir,
-  UprightFont=*-Regular,
-  ItalicFont=*-Italic,
-  BoldFont=*-Bold,
-  BoldItalicFont=*-BoldItalic,
-]{Roboto}
+\newfontfamily\headerfont{Times New Roman}
+\newfontfamily\headerfontlight{Times New Roman}
 
-\newfontfamily\headerfontlight[
-  Path=\@fontdir,
-  UprightFont=*-Thin,
-  ItalicFont=*-ThinItalic,
-  BoldFont=*-Medium,
-  BoldItalicFont=*-MediumItalic,
-]{Roboto}
-
-\newcommand*{\footerfont}{\sourcesanspro}
-\newcommand*{\bodyfont}{\sourcesanspro}
-\newcommand*{\bodyfontlight}{\sourcesanspro}
+\newcommand*{\footerfont}{\tnrfont}
+\newcommand*{\bodyfont}{\tnrfont}
+\newcommand*{\bodyfontlight}{\tnrfont}
 
 %-------------------------------------------------------------------------------
 %                Configuration for styles
@@ -194,22 +183,22 @@
 % For fundamental structures
 \newcommand*{\headerfirstnamestyle}[1]{{\fontsize{16pt}{1.3em}\headerfont\bfseries\color{text} #1}}
 \newcommand*{\headerlastnamestyle}[1]{{\fontsize{16pt}{1.3em}\headerfont\bfseries\color{text} #1}}
-\newcommand*{\headerpositionstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\scshape\color{awesome} #1}}
-\newcommand*{\headeraddressstyle}[1]{{\fontsize{9pt}{1.3em}\headerfont\itshape\color{text} #1}}
-\newcommand*{\headersocialstyle}[1]{{\fontsize{10pt}{1.3em}\headerfont\color{text} #1}}
-\newcommand*{\headerquotestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfont\itshape\color{darktext} #1}}
-\newcommand*{\footerstyle}[1]{{\fontsize{9pt}{1.3em}\footerfont\scshape\color{text} #1}}
-\newcommand*{\sectionstyle}[1]{{\fontsize{13pt}{1.3em}\bodyfont\scshape\bfseries\color{darktext}\@sectioncolor #1}}
+\newcommand*{\headerpositionstyle}[1]{{\fontsize{9.5pt}{1.3em}\bodyfont\scshape\color{awesome} #1}}
+\newcommand*{\headeraddressstyle}[1]{{\fontsize{9.5pt}{1.3em}\headerfont\itshape\color{text} #1}}
+\newcommand*{\headersocialstyle}[1]{{\fontsize{10.5pt}{1.3em}\headerfont\color{text} #1}}
+\newcommand*{\headerquotestyle}[1]{{\fontsize{10.5pt}{1.3em}\bodyfont\itshape\color{darktext} #1}}
+\newcommand*{\footerstyle}[1]{{\fontsize{9.5pt}{1.3em}\footerfont\scshape\color{text} #1}}
+\newcommand*{\sectionstyle}[1]{{\fontsize{13.5pt}{1.3em}\bodyfont\scshape\bfseries\color{darktext}\@sectioncolor #1}}
 \newcommand*{\subsectionstyle}[1]{{\fontsize{12pt}{1.3em}\bodyfont\scshape\textcolor{darktext}{#1}}}
-\newcommand*{\paragraphstyle}{\fontsize{9pt}{1.3em}\bodyfontlight\upshape\color{darktext}}
+\newcommand*{\paragraphstyle}{\fontsize{9.5pt}{1.3em}\bodyfontlight\upshape\color{darktext}}
 
 % For elements of entry
-\newcommand*{\entrytitlestyle}[1]{{\fontsize{10.5pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\entrypositionstyle}[1]{{\fontsize{10.5pt}{1.3em}\bodyfont\scshape\color{darktext} #1}}
-\newcommand*{\entrydatestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
-\newcommand*{\entrylocationstyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\slshape\bfseries\color{awesome} #1}}
-\newcommand*{\descriptionstyle}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\upshape\color{darktext} #1}}
-\newcommand*{\descriptionstylealt}[1]{{\fontsize{10pt}{1.3em}\bodyfontlight\raggedright\upshape\color{darktext} #1}}
+\newcommand*{\entrytitlestyle}[1]{{\fontsize{11pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\entrypositionstyle}[1]{{\fontsize{11pt}{1.3em}\bodyfont\scshape\color{darktext} #1}}
+\newcommand*{\entrydatestyle}[1]{{\fontsize{9.5pt}{1.3em}\bodyfontlight\slshape\color{darktext} #1}}
+\newcommand*{\entrylocationstyle}[1]{{\fontsize{10.5pt}{1.3em}\bodyfontlight\slshape\bfseries\color{awesome} #1}}
+\newcommand*{\descriptionstyle}[1]{{\fontsize{10.5pt}{1.35em}\bodyfontlight\upshape\color{darktext} #1}}
+\newcommand*{\descriptionstylealt}[1]{{\fontsize{10.5pt}{1.35em}\bodyfontlight\raggedright\upshape\color{darktext} #1}}
 
 % For elements of subentry
 \newcommand*{\subentrytitlestyle}[1]{{\fontsize{8pt}{1.3em}\bodyfont\mdseries\color{darktext} #1}}
@@ -219,10 +208,10 @@
 \newcommand*{\subdescriptionstyle}[1]{{\fontsize{8pt}{1.3em}\bodyfontlight\upshape\color{darktext} #1}}
 
 % For elements of honor
-\newcommand*{\honortitlestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\color{darktext} #1}}
-\newcommand*{\honorpositionstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\honordatestyle}[1]{{\fontsize{9pt}{1.3em}\bodyfont\color{darktext} #1}}
-\newcommand*{\honorlocationstyle}[1]{{\fontsize{9pt}{1.3em}\bodyfontlight\slshape\color{awesome} #1}}
+\newcommand*{\honortitlestyle}[1]{{\fontsize{9.5pt}{1.3em}\bodyfont\color{darktext} #1}}
+\newcommand*{\honorpositionstyle}[1]{{\fontsize{9.5pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\honordatestyle}[1]{{\fontsize{9.5pt}{1.3em}\bodyfont\color{darktext} #1}}
+\newcommand*{\honorlocationstyle}[1]{{\fontsize{9.5pt}{1.3em}\bodyfontlight\slshape\color{awesome} #1}}
 
 % For elements of skill
 \newcommand*{\skilltypestyle}[1]{{\fontsize{10pt}{1.3em}\bodyfont\bfseries\color{darktext} #1}}
@@ -349,7 +338,8 @@
 \newcommand{\acvHeaderAfterQuoteSkip}{5mm}
 
 % Others
-\newcommand{\acvSectionTopSkip}{1mm}
+\newcommand{\acvSectionTopSkip}{3mm}
+\newlength{\cvEntryGap}\setlength{\cvEntryGap}{1mm}
 \newcommand{\acvSectionContentTopSkip}{.5mm}
 
 
@@ -358,6 +348,7 @@
 %-------------------------------------------------------------------------------
 % Use to align an element of tabular table
 \newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{P}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}p{#1}}
 \newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
 \newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
 
@@ -595,7 +586,7 @@
   \end{tabular*}%
 }
 \newcommand*{\cventryprojects}[5]{%
-  \vspace{-0.5mm}
+  \vspace{0mm}
   \setlength\tabcolsep{0pt}
   \setlength{\extrarowheight}{0pt}
   \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r}
@@ -605,9 +596,10 @@
     \end{tabular*}%
     \vspace{-3.5mm}
     \descriptionstyle{#5}
+    \vspace{\cvEntryGap}
 }
 \newcommand*{\cventryalt}[5]{%
-  \vspace{-0.5mm}
+  \vspace{0mm}
   \setlength\tabcolsep{0pt}
   \setlength{\extrarowheight}{0pt}
   \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} L{0.33\textwidth} C{0.34\textwidth} R{0.33\textwidth}}
@@ -616,20 +608,33 @@
   \end{tabular*}%
   \vspace{-3.5mm}
   \descriptionstyle{#5}
-  \vspace{0.7mm}
+  \vspace{\cvEntryGap}
+}
+% Awards: one flowing entry per item (bold award + event, then location and description)
+% Usage: \cvaward{<award>}{<event>}{<location>}{<description>}
+\newenvironment{cvawards}{%
+  \vspace{\acvSectionContentTopSkip}
+  \vspace{1.5mm}
+  \setlength{\parskip}{0pt}
+  \par\noindent
+}{%
+  \par
+}
+\newcommand*{\cvaward}[4]{%
+  \noindent{\entrytitlestyle{#1, #2}}{\descriptionstyle{\ifempty{#3}{.\ }{\ (#3).\ }#4}}\par
+  \vspace{\cvEntryGap}\vspace{0.5mm}%
 }
 \newcommand*{\cventryalttwo}[5]{%
-  \par\noindent
-  \vspace{-7.5mm}
+  \par\vspace{0mm}\noindent
   \setlength\tabcolsep{0pt}
   \setlength{\extrarowheight}{0pt}
   \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} L{0.33\textwidth} C{0.34\textwidth} R{0.33\textwidth}}
     \entrytitlestyle{#3} & \entrytitlestyle{#2} & \entrytitlestyle{#4} \\
     % \multicolumn{3}{c}{\descriptionstyle{#5}}
-  \end{tabular*}%
-  \vspace{-5.5mm}
-  \par\noindent\parbox[t]{\textwidth}{\descriptionstylealt{#5}}%
-  \vspace{0.7mm}
+  \end{tabular*}\par
+  \vspace{-4.8mm}
+  \noindent\parbox[t]{\textwidth}{\descriptionstylealt{#5}}\par
+  \vspace{\cvEntryGap}
 }
 
 % Define an environment for cvsubentry
@@ -677,11 +682,10 @@
 % Define an environment for cvskill
 \newenvironment{cvskills}{%
   \vspace{\acvSectionContentTopSkip}
-  \vspace{-2.5mm}
   \begin{center}
     \setlength\tabcolsep{1ex}
-    \setlength{\extrarowheight}{0pt}
-    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l L{\textwidth * \real{0.9}}}
+    \setlength{\extrarowheight}{0.5mm}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l P{\textwidth - 3.8cm}}
 }{%
     \end{tabular*}
   \end{center}
@@ -696,7 +700,7 @@
 \newenvironment{cvitems}{%
   \vspace{-4.0mm}
   \begin{justify}
-  \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+  \begin{itemize}[leftmargin=2ex, topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=1.5pt]
     \setlength{\parskip}{0pt}
     \renewcommand{\labelitemi}{\bullet}
 }{%
